@@ -219,6 +219,7 @@ Since you now know how to build the layout, you can start building components. Y
 - https://tailwindflex.com
 - https://ui.aceternity.com/components
 - https://magicui.design 
+- https://gelatinui.com/
 - https://codyhouse.co 
 - https://uiverse.io/elements 
 - https://mantine.dev
